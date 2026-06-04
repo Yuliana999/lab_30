@@ -1,0 +1,24 @@
+.description-card {
+  background: #f0f7ff;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.description-card h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0 0 12px 0;
+}
+
+.description-card p {
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.65;
+  margin: 0 0 10px 0;
+}
+
+.description-card p:last-child {
+  margin-bottom: 0;
+}

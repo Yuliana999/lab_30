@@ -1,0 +1,22 @@
+.team-footer {
+  background: #1a1a2e;
+  color: #aaa;
+  padding: 24px 32px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 0.88rem;
+  line-height: 1.9;
+}
+
+.team-footer p {
+  margin: 0;
+}
+
+.team-footer a {
+  color: #74b9ff;
+  text-decoration: none;
+}
+
+.team-footer a:hover {
+  text-decoration: underline;
+}

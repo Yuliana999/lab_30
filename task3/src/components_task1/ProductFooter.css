@@ -1,0 +1,22 @@
+.product-footer {
+  background: #2c3e50;
+  color: #ccc;
+  padding: 24px 32px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 0.88rem;
+  line-height: 1.8;
+}
+
+.product-footer p {
+  margin: 0;
+}
+
+.product-footer a {
+  color: #74b9ff;
+  text-decoration: none;
+}
+
+.product-footer a:hover {
+  text-decoration: underline;
+}
